@@ -1,0 +1,70 @@
+body{
+    margin:0;
+    font-family: Arial;
+}
+
+/* Header */
+
+header{
+    background:#2c3e50;
+    color:white;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:10px;
+    text-decoration:none;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+/* Hero Section */
+
+.hero{
+    background:#3498db;
+    color:white;
+    padding:60px;
+    text-align:center;
+}
+
+/* Products */
+
+.products{
+    text-align:center;
+    padding:40px;
+}
+
+.product-box{
+    width:200px;
+    display:inline-block;
+    margin:20px;
+    padding:20px;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+.product-box img{
+    width:80px;
+}
+
+/* Contact */
+
+.contact{
+    background:#f4f4f4;
+    text-align:center;
+    padding:30px;
+}
+
+/* Footer */
+
+footer{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:10px;
+}
